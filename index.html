@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Name | Student Portfolio</title>
+  <meta name="description" content="A student portfolio showcasing projects, skills, achievements, and learning journey." />
+  <style>
+    :root{--bg:#0b1020;--panel:#121a2e;--panel2:#17223b;--text:#eef2ff;--muted:#a9b5d0;--accent:#7c9cff;--accent2:#69e2c2;--line:rgba(255,255,255,.1);--max:1100px}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:radial-gradient(ellipse at top right,#1a2850 0,transparent 38%),var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+    a{color:inherit;text-decoration:none} .wrap{width:min(var(--max),calc(100% - 40px));margin:auto} .nav{position:sticky;top:0;z-index:5;background:rgba(11,16,32,.84);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    .navinner{display:flex;justify-content:space-between;align-items:center;min-height:70px;gap:20px}.brand{font-weight:800;letter-spacing:.3px}.brand span{color:var(--accent2)}.navlinks{display:flex;gap:22px;flex-wrap:wrap;color:var(--muted);font-size:.92rem}.navlinks a:hover{color:var(--text)}
+    .hero{padding:86px 0 70px;display:grid;grid-template-columns:1.35fr .65fr;align-items:center;gap:45px}.eyebrow{color:var(--accent2);font-size:.82rem;font-weight:700;letter-spacing:2px;text-transform:uppercase}.hero h1{font-size:clamp(2.6rem,6vw,5rem);line-height:1.05;letter-spacing:-2px;margin:14px 0}.hero h1 em{font-style:normal;color:var(--accent)}.hero p{max-width:650px;color:var(--muted);font-size:1.08rem}.buttons{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-flex;padding:11px 18px;border-radius:12px;border:1px solid var(--line);font-weight:650}.btn.primary{background:var(--accent);color:#091126;border-color:transparent}.btn:hover{transform:translateY(-2px)}
+    .photo{width:250px;aspect-ratio:1;border-radius:28px;margin:auto;background:linear-gradient(145deg,#26375f,#131c33);border:1px solid var(--line);display:grid;place-items:center;overflow:hidden;box-shadow:0 25px 70px #0004}.photo img{width:100%;height:100%;object-fit:cover}.photo .placeholder{text-align:center;padding:20px;color:var(--muted)}.photo .placeholder strong{display:block;color:var(--text);font-size:1.15rem;margin-bottom:5px}
+    section{padding:58px 0}.sectionhead{margin-bottom:25px}.sectionhead .eyebrow{margin-bottom:7px}.sectionhead h2{font-size:2rem;letter-spacing:-.6px;margin:0}.sectionhead p{color:var(--muted);margin:8px 0 0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:linear-gradient(160deg,var(--panel),#101729);border:1px solid var(--line);border-radius:18px;padding:22px}.card h3{margin:0 0 8px;font-size:1.12rem}.card p{color:var(--muted);margin:0}.tagrow{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}.tag{font-size:.78rem;padding:5px 10px;border-radius:99px;background:#202d4b;color:#cbd7ff;border:1px solid #30436d}
+    .about{display:grid;grid-template-columns:1fr 1fr;gap:25px}.about .card{padding:26px}.timeline{border-left:1px solid #34415e;margin:8px 0 0 8px;padding-left:20px}.timeline article{position:relative;margin:0 0 20px}.timeline article:before{content:"";position:absolute;left:-25px;top:7px;width:9px;height:9px;border-radius:50%;background:var(--accent2)}.timeline small{color:var(--accent2);font-weight:700}
+    .certificate{display:grid;grid-template-columns:160px 1fr;gap:20px;align-items:center}.certpreview{height:115px;border:1px dashed #52617e;border-radius:12px;display:grid;place-items:center;color:var(--muted);text-align:center;padding:10px;font-size:.85rem}.certpreview img{width:100%;height:100%;object-fit:contain}.contactbox{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;background:linear-gradient(120deg,#1a2a4d,#142039);border:1px solid var(--line);padding:30px;border-radius:22px}.contactbox h2{margin:0 0 8px}.contactbox p{margin:0;color:var(--muted)}footer{padding:30px 0;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line);margin-top:45px}
+    @media(max-width:780px){.hero{grid-template-columns:1fr;padding-top:55px}.photo{grid-row:1;width:190px}.grid{grid-template-columns:1fr 1fr}.about{grid-template-columns:1fr}.navinner{align-items:flex-start;padding:15px 0;flex-direction:column}.navlinks{gap:14px}.certificate{grid-template-columns:1fr}.certpreview{max-width:220px}}
+    @media(max-width:520px){.grid{grid-template-columns:1fr}.hero h1{letter-spacing:-1px}.wrap{width:calc(100% - 28px)}}
+  </style>
+</head>
+<body>
+  <header class="nav"><div class="wrap navinner">
+    <a class="brand" href="#home">YOUR<span>PORTFOLIO</span></a>
+    <nav class="navlinks" aria-label="Main navigation"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#achievements">Achievements</a><a href="#contact">Contact</a></nav>
+  </div></header>
+  <main>
+    <section class="hero wrap" id="home">
+      <div><div class="eyebrow">B.Tech Student · 2nd Year</div>
+        <h1>Hi, I'm <em> Nageti Venkata Siva</em>.</h1>
+        <p>I'm a student passionate about technology, learning new skills, and building useful projects. This portfolio is a snapshot of my journey so far.</p>
+        <div class="buttons"><a class="btn primary" href="#projects">Explore my work ↗</a><a class="btn" href="#contact">Get in touch</a></div>
+      </div>
+      <div class="photo"><div class="placeholder" style="background-image: url(c:\Users\maham\OneDrive\Desktop\nss photos\my pic.jpeg);"><strong>Your Photo</strong>Replace with your profile picture</div></div>
+    </section>
+
+    <section class="wrap" id="about"><div class="sectionhead"><div class="eyebrow">A little about me</div><h2>My Journey</h2><p>Replace this starter text with your own introduction.</p></div>
+      <div class="about"><div class="card"><h3>About Me</h3><p>I'm currently pursuing B.Tech in CSE at RGUKT NUZVID. I enjoy exploring [your interests], collaborating with others, and turning ideas into practical solutions.</p><div class="tagrow"><span class="tag">Curious Learner</span><span class="tag">Teamwork</span><span class="tag">Problem Solving</span></div></div>
+      <div class="card"><h3>Education</h3><div class="timeline"><article><small>2024 – Present (edit dates)</small><h3>B.Tech · [Branch]</h3><p>[College Name] · 2nd Year</p></article><article><small>Previous</small><h3>[Intermediate / Diploma]</h3><p>[Institution Name]</p></article></div></div></div>
+    </section>
+
+    <section class="wrap" id="skills"><div class="sectionhead"><div class="eyebrow">What I'm learning</div><h2>Skills</h2><p>Add skills you know or are currently practicing.</p></div>
+      <div class="grid"><div class="card"><h3>Programming</h3><p>[C / Python / Java / etc.]</p><div class="tagrow"><span class="tag">Beginner / Intermediate</span></div></div><div class="card"><h3>Web & Tools</h3><p>[HTML, CSS, Git, VS Code, etc.]</p><div class="tagrow"><span class="tag">Currently Learning</span></div></div><div class="card"><h3>Core Strengths</h3><p>[Communication, teamwork, design, research]</p><div class="tagrow"><span class="tag">Add your strengths</span></div></div></div>
+    </section>
+
+    <section class="wrap" id="projects"><div class="sectionhead"><div class="eyebrow">Things I've made</div><h2>Projects</h2><p>Use these cards for coursework, hackathon ideas, or personal projects.</p></div>
+      <div class="grid"><div class="card"><h3>Project 01 · [Project Name]</h3><p>Briefly explain the problem, what you built, and what you learned.</p><div class="tagrow"><span class="tag">[Technology]</span><span class="tag">[Role]</span></div></div><div class="card"><h3>Project 02 · [Project Name]</h3><p>Add a short description of your project and its purpose.</p><div class="tagrow"><span class="tag">[Technology]</span></div></div><div class="card"><h3>Project 03 · Coming Soon</h3><p>Your next idea can go here as you continue learning.</p><div class="tagrow"><span class="tag">In Progress</span></div></div></div>
+    </section>
+
+    <section class="wrap" id="achievements"><div class="sectionhead"><div class="eyebrow">Milestones</div><h2>Achievements & Certificates</h2><p>Showcase your SIH participation certificate and other accomplishments.</p></div>
+      <div class="card certificate"><div class="certpreview">SIH Certificate<br>Preview area</div><div><h3>Smart India Hackathon (SIH) · Participation</h3><p>[Year] · [Team / Problem Statement, if you want to include it]</p><div class="tagrow"><span class="tag">Hackathon</span><span class="tag">Teamwork</span><span class="tag">Innovation</span></div><p style="margin-top:12px"><a class="btn" href="#">Add certificate link</a></p></div></div>
+      <div class="grid" style="margin-top:16px"><div class="card"><h3>[Certificate / Achievement]</h3><p>[Issuer · Year]</p></div><div class="card"><h3>[Workshop / Course]</h3><p>[Platform or organization · Year]</p></div><div class="card"><h3>[Other milestone]</h3><p>[Details · Year]</p></div></div>
+    </section>
+
+    <section class="wrap" id="contact"><div class="contactbox"><div><div class="eyebrow">Let's connect</div><h2>Have an idea or opportunity?</h2><p>I'd be happy to connect, collaborate, and learn.</p></div><div class="buttons"><a class="btn primary" href="mailto:your.email@example.com">Email me</a><a class="btn" href="#">LinkedIn ↗</a><a class="btn" href="#">GitHub ↗</a></div></div></section>
+  </main>
+  <footer><div class="wrap">© <span id="year">2026</span> [Your Name] · Student Portfolio · Built with HTML & CSS</div></footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
